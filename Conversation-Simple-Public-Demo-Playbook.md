@@ -1,1 +1,6 @@
-Welcome to the conversation-simple wiki!!
+<h2>DISCRIPTION</h2>
+<p>The IBM Watson Conversation Simple demo provides a conversation way to interact with a virtual car.
+The user can issue commands to the virtual car, such as 'turn on the wipers', and the virtual car will respond 'I'll turn the wipers on for you' .
+   
+On the right hand side of the virtual car demo, the user can see the JSON code that is sent and recieved from the conversation service.</p>
+
