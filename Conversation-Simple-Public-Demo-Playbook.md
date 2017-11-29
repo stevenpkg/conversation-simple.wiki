@@ -92,18 +92,7 @@ That curl command should always work and produce a JSON response similar to:
           },
           "branch_exited":true,
           "branch_exited_reason":"completed"
-       },
-       "AConoff":"off",
-       "lightonoff":"off",
-       "musiconoff":"off",
-       "appl_action":"",
-       "heateronoff":"off",
-       "volumeonoff":"off",
-       "wipersonoff":"off",
-       "default_counter":0,
-       "previous_cuisine":"",
-       "previous_restaurant_date":"",
-       "previous_restaurant_time":""
+       }
     }
  }
 ```
