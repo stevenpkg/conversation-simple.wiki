@@ -56,16 +56,13 @@ working before completing the active deployment (zero-downtime).
 
 That curl command should always work and produce a JSON response similar to:
 
-<code>
+```
 {
     "intents":[
-
     ],
     "entities":[
- 
     ],
     "input":{
- 
     },
     "output":{
        "text":[
@@ -75,7 +72,6 @@ That curl command should always work and produce a JSON response similar to:
           "Start And Initialize Context"
        ],
        "log_messages":[
- 
        ]
     },
     "context":{
@@ -110,7 +106,7 @@ That curl command should always work and produce a JSON response similar to:
        "previous_restaurant_time":""
     }
  }
- </code>
+```
  
  # Production
  * Account: Watson Platform Services System ID's Account
