@@ -56,9 +56,10 @@ working before completing the active deployment (zero-downtime).
 
 That curl command should always work and produce a JSON response similar to:
 
-`{
+<code>
+{
     "intents":[
- 
+
     ],
     "entities":[
  
@@ -108,7 +109,8 @@ That curl command should always work and produce a JSON response similar to:
        "previous_restaurant_date":"",
        "previous_restaurant_time":""
     }
- }`
+ }
+ </code>
  
  # Production
  * Account: Watson Platform Services System ID's Account
